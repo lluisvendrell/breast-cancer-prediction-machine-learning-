@@ -67,4 +67,4 @@ Proyecto académico en desarrollo. Los resultados y conclusiones deben completar
 
 ## Autora
 
-Añade aquí tu nombre o enlace a tu perfil de GitHub/LinkedIn si quieres mostrarlo.
+https://www.linkedin.com/in/lluis-vendrell-miguel/ 
