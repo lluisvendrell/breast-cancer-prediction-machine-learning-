@@ -65,6 +65,6 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · SHAP · Jo
 
 Proyecto académico en desarrollo. Los resultados y conclusiones deben completarse después de ejecutar el notebook. No se incluyen métricas de rendimiento predeterminadas porque dependen de la ejecución del experimento.
 
-## Autora
+## Autor
 
 https://www.linkedin.com/in/lluis-vendrell-miguel/ 
